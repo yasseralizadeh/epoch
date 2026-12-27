@@ -1,0 +1,54 @@
+#0|The price of distance
+135 One hollowed tree could carry more than a man. |138 Bound together, reeds could carry a village's harvest.
+176 Then copper crossed the sea, far beyond its mines. |198 Soon entire harbors filled with goods from distant shores.
+4 But inland, every mile cost precious water. |211 On land, a single well could decide a caravan's fate.
+15 Steam rewrote that calculation. Coal bought speed. |68 Then railways carried coffee over mountains in hours.
+225 Today, crossing water is just the morning commute. |69 And distances once measured in days become a morning commute.
+#0|Who fed the city?
+106 A city begins here, with a handful of grain. |114 Before the first cities, someone had to grind breakfast.
+1 But feeding thousands meant teaching rivers where to flow. |0 Along the Nile, the flood set the dinner table.
+166 Then came a second problem. Who got how much? |183 Keeping track of grain became a full time job.
+203 In Pompeii, mills turned those harvests into daily bread. |5 In China, markets brought distant harvests within walking distance.
+73 Behind every tower, that ancient supply line still runs. |17 This skyline still depends on a harvest beyond the horizon.
+#0|A message out of time
+236 How do you send a message across a thousand generations? |239 In a dark cave, a gesture outlives its maker.
+144 In clay, even a simple count could survive centuries. |171 A reed pressed into clay could preserve a voice.
+191 Kings carved their version of history into stone. |195 In Persia, carved processions carried an empire's message.
+212 On parchment, words could travel wherever people went. |214 In Baghdad, copying a manuscript gave it another lifetime.
+223 Today, a tiny circuit can carry a library. |224 And sometimes, a wall becomes a page for everyone.
+#1|Back to the sea
+20 Long before whales, armored creatures patrolled the seabed. |21 Before whales ruled the waves, armored fish held sway.
+27 Then a land mammal began hunting in the shallows. |92 Millions of years later, early whales haunted these shallows.
+28 Their descendants would never need to walk again. |63 Eventually, the open ocean itself became home.
+42 Beneath the waves, whole forests offered food and shelter. |41 Meanwhile on land, other mammals grazed vast grasslands.
+100 Yet every whale must return to the surface for air. |104 Like whales, even sea turtles must surface to breathe.
+#1|The arms race
+57 In ancient seas, a shell could mean survival. |20 On the seabed, armor came in overlapping plates.
+23 On land, a new danger lurked along the rivers. |88 Later, riverbanks became hunting grounds for powerful reptiles.
+25 Now predators pursued their prey on two legs. |89 Even a small dinosaur could turn cover into an advantage.
+24 Some prey answered with sheer size. |90 Other dinosaurs fed together, many eyes scanning for danger.
+97 Today, a hunter's best weapon can be invisibility. |98 And sometimes, the winning move is staying perfectly still.
+#1|The power of sunlight
+18 A film of microbes catches sunlight on ancient shores. |54 The first solar collectors were alive, and microscopic.
+19 Later, branching algae reached upward through the water. |84 Across shallow seas, living carpets spread wherever light penetrated.
+22 On land, plants built towers to reach the sun. |59 Soon, branches closed overhead and darkened entire swamps.
+29 Millions of years later, that canopy became a home. |62 Among those branches, primates found food and shelter.
+105 Even a gorilla runs on sunlight stored in leaves. |34 An elephant follows the rains to harvest sunshine in grass.
+#2|The ocean that split a world
+300 Imagine walking between continents without ever seeing the sea. |250 One immense landmass dominates the globe. Its name is Pangaea.
+200 Deep below, stretching crust begins to tear apart. |160 Narrow seas now occupy cracks in the supercontinent.
+130 A new rift opens between Africa and South America. |90 The South Atlantic widens between two retreating shores.
+50 New ocean floor keeps pushing the coastlines apart. |20 The gap grows wider, a few centimeters at a time.
+0 Look closely. The facing coasts still echo that ancient fracture. |1 An ocean now fills what began as a crack.
+#2|A planet finds its blue
+4540 Our blue planet began in a storm of collisions. |4500 Early Earth glowed with the heat of countless impacts.
+4400 As heat escaped, patches of solid crust could survive. |4200 Cooling rock formed a fragile skin around the planet.
+4000 As vapor condensed, water gathered in the lowlands. |3500 Ancient oceans surrounded scattered islands of volcanic rock.
+2500 In those waters, microbes released a remarkable waste product. Oxygen. |2400 Then oxygen from tiny organisms began accumulating in the air.
+0 Today, that ocean world is still unmistakably blue. |5 Even with continents fully grown, the oceans dominate the view.
+#2|Earth on ice
+1000 How far toward the equator could polar ice ever reach? |1500 For an ocean planet, freezing begins a dangerous experiment.
+720 As ice spreads, it reflects more sunlight into space. |635 When ice reaches low latitudes, the planet reflects more sunlight.
+500 Eventually the freeze breaks. Sunlight warms open seas again. |400 Long after the thaw, shallow seas flood the continents.
+.021 Much later, ice sheets bury much of North America. |1 Later ice ages reshape continents without freezing the entire globe.
+0 Today, the remaining ice still helps cool our world. |.01 As ice retreats, rising seas redraw the world's coastlines.

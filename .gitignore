@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+__pycache__/
+*.wav
+*.dat
+*.zip
+*.tar.gz
+.openai/
+!media/*.zip
+dist/**/*.mp3
+dist/**/*.m4a
+dist/**/*.webp
+dist/**/*.woff2

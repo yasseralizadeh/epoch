@@ -1,0 +1,106 @@
+0 2453 Birds along the Nile
+1 61 Flowing canal
+2 1267 Mountain wind
+3 2473 Birds near irrigation channels
+4 2495 Desert caravan route
+5 364 Open market chatter
+6 368 Voices in the plaza
+7 7 Farmyard animals
+8 77 Horses galloping on dirt
+9 434 Market crowd
+10 1187 Wood creaking at sea
+11 1216 Forest river
+12 1182 Rowing on the canal
+13 3074 Working shipyard
+14 444 Bazaar conversations
+15 1630 Steam locomotive passing
+16 2930 Street traffic
+17 361 Downtown crowds
+18 1191 Submerged coast
+19 1209 Water over algae
+20 1205 Underwater currents
+21 1181 Water in motion
+22 2414 Forest insects
+23 1785 Insects on the riverbank
+24 2455 River in the valley
+25 1237 Wind in the trees
+26 2427 Leaves in the breeze
+27 1190 Breaking water on rocks
+28 1194 Open sea below the surface
+29 2434 Jungle birds
+30 1175 Winter gusts
+31 1227 Insects in the grasses
+32 2467 Early morning birds
+33 1234 Spring birds
+34 2472 Savanna birds
+35 325 Tropical birds and marsh insects
+36 1206 Surf on the coast
+37 1756 Village chickens
+38 1331 A distant wildfire
+39 1784 Riverbank insects
+40 1238 Wind and birds in the taiga
+41 1276 Exposed steppe wind
+42 1195 Submerged kelp beds
+43 1220 Sheltered forest
+44 1235 Birds along the forest edge
+45 1185 Harbor waves and seabirds
+46 377 Crowded trading hall
+47 1188 Birds over the waterfront
+48 453 Conversations under the arches
+49 1208 Waves against the quay
+50 1189 Coastal swells
+51 358 Footsteps and voices
+52 78 Horses at a walk
+53 2488 Wind on the caravan trail
+54 1196 Shallow water
+55 2454 Subsurface swell
+56 1179 Water among the algae
+57 1200 Continental shelf currents
+58 1201 Sea currents
+59 2416 Insects in the swamp
+60 1225 Rain through the canopy
+61 2459 Floodplain insects
+62 2451 Tropical river wildlife
+63 3126 Ocean depths
+64 1199 Pacific surf
+65 1755 Livestock and birds
+66 81 Hooves on stone
+67 1636 Train wheels on rails
+68 1628 Steam engine pulling away
+69 1554 Passing vehicles
+70 2931 Avenue traffic
+71 2465 City skyline
+72 2929 Traffic along the waterfront
+73 2678 Distant city hum
+74 1330 Hearth fire
+75 1213 European woodland
+76 2456 Wetland wildlife
+77 2458 Birds at a freshwater shore
+78 2658 Wind in the Andes
+79 2450 Forest lake
+80 1202 Coastal waves
+81 2452 River trading route
+82 1204 Water lapping at rocks
+83 1321 Bubbles under water
+84 2513 Currents over the shallows
+85 1172 Wind across ice
+86 1180 Water below the surface
+87 1198 Shallow seabed currents
+88 2415 Storm over a river
+89 2429 Rustling underfoot
+90 2460 Insects near a lake
+91 2407 Wind before a storm
+92 1183 Submerged currents
+93 1780 Grassland insects
+94 2490 Open country wind
+95 2494 Dry ground in the wind
+96 1210 Forest birds
+97 2433 Rainforest calls
+98 1241 Frogs in the wetland
+99 80 A horse snorting
+100 2457 A splash at the surface
+101 2392 Rain in the forest
+102 1239 Woodland birds
+103 2461 Rushing water
+104 3076 Underwater resonance
+105 2431 Rain through dense foliage

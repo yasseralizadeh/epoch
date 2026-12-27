@@ -1,0 +1,18 @@
+/* Self-hosted Arabic-script subsets. See the two adjacent OFL license files. */
+@font-face{
+ font-family:Vazirmatn;src:url('vazirmatn.woff2') format('woff2');
+ font-weight:100 900;font-style:normal;font-display:swap
+}
+@font-face{
+ font-family:"Noto Naskh Arabic";src:url('noto-naskh-arabic.woff2') format('woff2');
+ font-weight:400 700;font-style:normal;font-display:swap
+}
+:root{
+ --fa-body:Vazirmatn,Tahoma,sans-serif;
+ --fa-heading:"Noto Naskh Arabic",Vazirmatn,serif
+}
+html.farsi body,html.farsi :is(button,input,select,textarea,p,small,b,strong,output){
+ font-family:var(--fa-body);letter-spacing:normal
+}
+html.farsi :is(h1,h2,h3){font-family:var(--fa-heading);font-weight:600;line-height:1.4;letter-spacing:normal}
+html.farsi [data-copyright]{direction:ltr;unicode-bidi:isolate;font-family:system-ui,sans-serif;letter-spacing:normal;white-space:nowrap}
