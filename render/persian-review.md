@@ -80,3 +80,45 @@ These are proposed readings only. Re-export and match the current English before
 | 503 | غَربِ آمریکایِ شُمالی. صَد و پنجاه و پَنج میلیون سال پیش. | دایناسورهای گیاه‌خواری که رویِ پُشتِشان صَفحه‌های اُستُخوانی دارند، از گیاهانِ کوتاه تَغذیه می‌کنند. |
 | 504 | غَربِ آمریکایِ شُمالی. صَد و پنجاه میلیون سال پیش. | دایناسورهای گَردَن‌دِراز در دَشت‌های سیلابی پَرسه می‌زَنَند. رَدِّ این دَشت‌ها در سازَندِ موریسُن مانده است. |
 | 505 | آلمان. صَد و چِهِل و نُه میلیون سال پیش. | در سَنگِ آهَک، نَقشِ پَرهای پَرواز در کِنارِ دَندان‌ها و دُمِ بُلَندِ اُستُخوانی حِفظ شُده است. |
+
+## 2026-12-27 · Recovered recording sessions
+
+Reviewed the previously unissued studio sessions against 217. No new generation this run. Auditioned each final MP3 with its matching introduction. The 140 paired entries cover 74 Human, 41 Life and 25 Earth. There are 144 indexed recordings including the five additional article/title tracks. Earth and 217 are unchanged.
+
+- New Human entries — 184 and 312 (same Alexander crossing script, place, point and date, one recording with both cue IDs), 305, 306, 327. Removed a transient in silence after the date in 306.
+- New Life entries — 512 and 520. Six distinct new main lines in total.
+- Corrections — 7 and 21 main lines, 16 introduction, 385 location joined in silence to the existing «سه و نیم میلیارد» date, 392 reef location and 400 western North America. These do not count as new pairs.
+- Still open on existing entries — 21 keeps China until سوژو is clear, 280, 361, 388, 389 and 412 (recheck دویست و پنجاه هزار with the precise location). Do not use the rejected بیلیارد introduction for 385.
+- New Human recordings held for clearer readings — 287, 288, 290, 291, 293, 294, 296, 298, 299, 301, 304, 307, 310, 320, 325, 338, 339, 343, 349, 359, 363, 365. Watch the years, مردم, سکوها, مُغول, ناپلئون and missing consonants.
+- New Life recordings held — 499, 501, 502, 504, 506 and 516. Check numbers, سُر, پَرسه, آغاز and تخم‌ها. Prior holds still apply unless superseded above.
+
+## 2026-12-28 · Location correction and next readings
+
+Checked 217 and the six open flags in version 40. For 412, used the approved narrator’s complete western North America phrase from 400 and kept 412’s own date and body. Joined in silence. Verified «غرب آمریکای شمالی، دویست و پنجاه هزار سال پیش» and the full sentence together after MP3 export. No new coverage. No changes to 400 or the reference.
+
+Open corrections — 21 says China, pending a clean «سوژو، چین». In 280, check «پَرتوِ ایکس» and «گاسلینگ» and the short click. In 361, the two readings of Moscow differ. Use «مُسکو» once in the introduction, then «ناپُلِئون با سِپاهش به شهر می‌رسد، اَمّا کمی بعد ناچار به عَقَب‌نِشینی می‌شود.» Both 388 and 389 still have a long first vowel in جُلبَک‌ها. Keep their dates, including the distinction between میلیارد and میلیون. All previous holds on unpublished scenes remain.
+
+### Fresh unrecorded readings
+
+Checked against the English scene lines. Drafts only. Keep out of the playback index until both audio parts pass. Recheck current source and saved narrator access before recording.
+
+| ID | Introduction | Main line |
+|---|---|---|
+| 295 | دَرّهٔ رودِ سِند. دو هزار و پانصد سال پیش از میلاد. | در موهِنْجودارو و هاراپّا، مَردُم خیابان‌ها و آبراهه‌ها را از رویِ نَقشه می‌سازند و از وَزنه‌های یِکسان اِستِفاده می‌کنند. |
+| 297 | آسیایِ مَرکَزی. هزار و هَشتصَد سال پیش از میلاد. | گروه‌هایی که نیاکانِشان در دَشت‌های پَهناوَرِ شُمال زندگی می‌کردند، از اینجا به سَمتِ جُنوب می‌رَوَند. |
+| 300 | آن‌یانگ، چین. هزار و دویست و پَنجاه سال پیش از میلاد. | رویِ اُستُخوان و لاکِ لاک‌پُشت، نِمونه‌هایی از نُخُستین نِوِشته‌های چینی به جا مانده است. |
+| 302 | ساحِلِ شَرقیِ مِدیتِرانه. هزار و صَد سال پیش از میلاد. | بازرگانانِ شهرهایِ ساحِلی، دامَنِهٔ داد و سِتَدِ خود را در سَراسَرِ مِدیتِرانه گُستَرِش می‌دهند. |
+| 309 | دَشتِ ماراتُن، یونان. چَهارصَد و نَوَد سال پیش از میلاد. | نیروهایی به فَرماندِهیِ آتِنی‌ها، سِپاهِ ایران را که در ساحِل پیاده شُده، پَس می‌رانَند. |
+| 311 | یونان. چَهارصَد و سی و یِک سال پیش از میلاد. | آتِن و اِسپارت واردِ جَنگی طولانی می‌شَوَند که تَوازُنِ قُدرَت را در یونان دِگَرگون می‌کند. |
+| 318 | پُمپِئی، ایتالیا. سالِ هَفتاد و نُهِ میلادی. | فَوَرانِ آتَشفِشانِ وِزوو چَند شَهرِ رومی را زیرِ خاکِستَر می‌بَرَد. خیابان‌ها، کارگاه‌ها و نِشانه‌های زِندگیِ روزمَرّه زیرِ آن می‌مانَند. |
+| 319 | ایران. سالِ دویست و بیست و چَهارِ میلادی. | اَردَشیر، شاهِ اَشکانی را شِکَست می‌دهد و سِلسِلِهٔ ساسانیان را بُنیان می‌گُذارَد. |
+| 321 | شُمالِ هِند. سالِ سیصَد و بیستِ میلادی. | فَرمانرَوایانِ دودمانِ گوپتا با لَشکَرکِشی و بَستَنِ پِیمان، نُفوذِ خود را گُستَرِش می‌دهند. |
+| 323 | اَکسوم، حَبَشه. سالِ چَهارصَدِ میلادی. | این پادشاهی، بُلَندی‌هایِ اِتیوپی را به مَراکِزِ بازرگانی در آن سویِ دَریایِ سُرخ پِیوَند می‌دهد. |
+| 328 | بَغداد. سالِ هَفتصَد و شَصت و دویِ میلادی. | مَنصور، خَلیفِهٔ عَبّاسی، پایتَختِ تازه‌ای در کِنارِ رودِ دِجله بَنا می‌کند. |
+| 332 | پیرامونِ دَرْیاچِهٔ چاد. سالِ هزار و یِکِ میلادی. | فَرمانرَوایانِ کانِم از بازرگانی در راه‌هایی که مِنطَقِهٔ ساحِل را به شُمالِ آفریقا پِیوَند می‌دهند، ثَروَت به دَست می‌آوَرَند. |
+| 336 | مُغولِستان. سالِ هزار و دویست و شِشِ میلادی. | تِموجین را با لَقَبِ چِنگیزخان به فَرمانرَوایی بَرمی‌گُزینَند. |
+| 508 | لیائونینگ، چین. صَد و بیست میلیون سال پیش. | در سَنگواره‌های اینجا، نَقشِ پَرهای پَرَندگان و دایناسورهای دیگَر به جا مانده است. |
+| 509 | ویکتوریا، جُنوبِ اُسترالیا. صَد و پانزده میلیون سال پیش. | سَنگواره‌ها نِشان می‌دهند که دایناسورهای کوچک، ماه‌های طولانیِ تاریکی را در اینجا پُشتِ سَر می‌گُذاشتَند. |
+| 511 | میانمار. نَوَد و نُه میلیون سال پیش. | حَشَرات و جانِوَرانِ کوچکِ دیگَر در صَمغِ دِرَختان گیر می‌اُفتَند. این صَمغ به مُرورِ زَمان به کَهرُبا تَبدیل می‌شود. |
+| 513 | پاتاگونیا، آرژانتین. نَوَد میلیون سال پیش. | بَعضی از دایناسورهای گَردَن‌دِرازِ اینجا، از گروهِ تیتانوسورها، به اَندازه‌هایی شِگِفت‌اَنگیز می‌رِسَند. |
+| 519 | کُلُرادو، آمریکا. شَصت و پَنج میلیون سال پیش. | سَنگواره‌ها نِشان می‌دهند که پَس از بَرخوردِ سیّارَک، جُثِّهٔ پِستانداران رَفتِه‌رَفتِه بُزُرگ‌تَر شُد. |
