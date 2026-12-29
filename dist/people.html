@@ -41,4 +41,4 @@ function draw(){
 $('scope').onchange=()=>{region='';draw()};$('q').oninput=draw
 $('reset').onclick=()=>{region=$('scope').value=$('q').value='';draw()}
 $('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',[fields,...current].map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download='Featured-people.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6000)}
-draw()</script><script src="fa-data.js?v=42"></script><script src="language.js?v=37"></script></html>
+draw()</script><script src="fa-data.js?v=43"></script><script src="language.js?v=37"></script></html>
