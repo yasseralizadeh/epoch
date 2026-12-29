@@ -1,0 +1,17 @@
+# Static server for dist/ (see Dockerfile). Byte ranges for audio are
+# Caddy's default. Pages, scripts and styles are re-checked on each visit
+# so an update reaches people at once; pictures and recordings keep an hour.
+{
+	admin off
+	auto_https off
+}
+
+:{$PORT:8080} {
+	root * /srv
+	encode zstd gzip
+	@fresh path / *.html *.js *.css *.txt
+	header @fresh Cache-Control no-cache
+	@media not path / *.html *.js *.css *.txt
+	header @media Cache-Control "public, max-age=3600"
+	file_server
+}
